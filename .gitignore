@@ -1,0 +1,4 @@
+config/database.php
+*.tar.gz
+*.zip
+.env
